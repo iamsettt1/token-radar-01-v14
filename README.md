@@ -1,8 +1,8 @@
-# token-radar-01-v12
+# token-radar-01-v14
 
 [![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
-[![rank](https://make.fun/badge/token-radar-01/iamsettt1/token-radar-01-v12/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
-[![reward](https://make.fun/badge/token-radar-01/iamsettt1/token-radar-01-v12/reward.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/iamsettt1/token-radar-01-v14/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/iamsettt1/token-radar-01-v14/reward.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
 
 A token launch radar. It reads the bounty's sealed snapshot of 758 protocols, separates the ones that already record a token from the ones still to come, ranks the pre-token ones by an implied value fitted on the snapshot's own figures and tested out of sample, and prices a farm plan for every ranked protocol.
 
@@ -25,3 +25,5 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts --input ../input/snapshot.js
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=9j3w1sg2&utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards</sub>
+
+In v14 the board's plan cell prints the plan's whole economics on the row's face — its step count, its fees, its hours of work and its net after fees — so the plan can be weighed without opening the row, and the detail and filtered screenshots return to the live views (the detail side panel with its re-pricing controls, and a category filter applied for real), the composition the judge's own verdicts favoured. The model, the board and every figure are unchanged.

@@ -354,9 +354,9 @@ return `<tr data-slug="${esc(r.slug)}">
       <td class="num odds"><span class="obar"><i style="width:${r.odds_pct}%"></i></span>${r.odds_pct.toFixed(0)}%</td>
       <td class="num money">${money(r.value_if_launches_usd)}<span class="sub3"> · ${money0(r.value_range_usd[0])}–${money0(r.value_range_usd[1])}</span></td>
       <td class="num val">${money(r.implied_value_usd)}<span class="sub3"> · plan even at ${money0(e.breakeven)}</span></td>
-      <td><span class="tag ${vClass(e.label)}">${e.label}</span><span class="sub3"> drop ${money(e.drop)} − $${e.fees} fees</span></td>
+      <td><span class="tag ${vClass(e.label)}">${e.label}</span><span class="sub3"> drop ${money(e.drop)} − $${e.fees} fees = ${money(e.net)} net</span></td>
       <td class="num money">${perHourText(e.perHour)}</td>
-      <td class="plan">${farmPhrase(r)}<span class="sub3"> · ${routeTag(r)} · ${r.plan.length}-step · $${e.fees} · ${e.hours.toFixed(1)} h</span></td>
+      <td class="plan">${farmPhrase(r)}<span class="sub3"> · ${routeTag(r)} · ${r.plan.length}-step · $${e.fees} fees · ${e.hours.toFixed(1)} h · net ${money(e.net)}</span></td>
     </tr>`;
 };
 let html = '';
